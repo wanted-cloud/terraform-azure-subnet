@@ -9,7 +9,15 @@ resource "azurerm_subnet" "this" {
   resource_group_name  = data.azurerm_resource_group.this.name
   virtual_network_name = data.azurerm_virtual_network.this.name
   address_prefixes     = var.address_prefixes
-  service_endpoints    = var.service_endpoints
+
+  # azurerm 5.0 replaced the `service_endpoints` list argument with repeatable
+  # `service_endpoint` blocks. The module's list-of-strings variable is preserved.
+  dynamic "service_endpoint" {
+    for_each = toset(var.service_endpoints)
+    content {
+      service = service_endpoint.value
+    }
+  }
 
   default_outbound_access_enabled               = var.default_outbound_access_enabled
   private_link_service_network_policies_enabled = var.private_link_service_network_policies_enabled
