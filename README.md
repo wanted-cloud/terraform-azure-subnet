@@ -19,13 +19,13 @@ The following requirements are needed by this module:
 
 - <a name="requirement_terraform"></a> [terraform](#requirement\_terraform) (>= 1.9)
 
-- <a name="requirement_azurerm"></a> [azurerm](#requirement\_azurerm) (>=4.20.0)
+- <a name="requirement_azurerm"></a> [azurerm](#requirement\_azurerm) (5.7.0)
 
 ## Providers
 
 The following providers are used by this module:
 
-- <a name="provider_azurerm"></a> [azurerm](#provider\_azurerm) (>=4.20.0)
+- <a name="provider_azurerm"></a> [azurerm](#provider\_azurerm) (5.7.0)
 
 ## Required Inputs
 
@@ -215,15 +215,15 @@ Description: n/a
 
 The following resources are used by this module:
 
-- [azurerm_subnet.this](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/subnet) (resource)
-- [azurerm_subnet_nat_gateway_association.this](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/subnet_nat_gateway_association) (resource)
-- [azurerm_subnet_network_security_group_association.this](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/subnet_network_security_group_association) (resource)
-- [azurerm_subnet_route_table_association.this](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/subnet_route_table_association) (resource)
-- [azurerm_nat_gateway.this](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/data-sources/nat_gateway) (data source)
-- [azurerm_network_security_group.this](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/data-sources/network_security_group) (data source)
-- [azurerm_resource_group.this](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/data-sources/resource_group) (data source)
-- [azurerm_route_table.this](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/data-sources/route_table) (data source)
-- [azurerm_virtual_network.this](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/data-sources/virtual_network) (data source)
+- [azurerm_subnet.this](https://registry.terraform.io/providers/hashicorp/azurerm/5.7.0/docs/resources/subnet) (resource)
+- [azurerm_subnet_nat_gateway_association.this](https://registry.terraform.io/providers/hashicorp/azurerm/5.7.0/docs/resources/subnet_nat_gateway_association) (resource)
+- [azurerm_subnet_network_security_group_association.this](https://registry.terraform.io/providers/hashicorp/azurerm/5.7.0/docs/resources/subnet_network_security_group_association) (resource)
+- [azurerm_subnet_route_table_association.this](https://registry.terraform.io/providers/hashicorp/azurerm/5.7.0/docs/resources/subnet_route_table_association) (resource)
+- [azurerm_nat_gateway.this](https://registry.terraform.io/providers/hashicorp/azurerm/5.7.0/docs/data-sources/nat_gateway) (data source)
+- [azurerm_network_security_group.this](https://registry.terraform.io/providers/hashicorp/azurerm/5.7.0/docs/data-sources/network_security_group) (data source)
+- [azurerm_resource_group.this](https://registry.terraform.io/providers/hashicorp/azurerm/5.7.0/docs/data-sources/resource_group) (data source)
+- [azurerm_route_table.this](https://registry.terraform.io/providers/hashicorp/azurerm/5.7.0/docs/data-sources/route_table) (data source)
+- [azurerm_virtual_network.this](https://registry.terraform.io/providers/hashicorp/azurerm/5.7.0/docs/data-sources/virtual_network) (data source)
 
 ## Usage
 
